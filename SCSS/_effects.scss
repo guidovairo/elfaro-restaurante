@@ -1,0 +1,28 @@
+body {
+  background: radial-gradient(circle, goldenrod, khaki);
+  transition: background 0.5s;
+}
+
+@keyframes mover {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(20px); }
+  100% { transform: translateX(0); }
+}
+
+h1 {
+  animation: mover 2s infinite;
+  transform-origin: center;
+}
+
+main img {
+  transition: transform 0.3s;
+}
+
+main img:hover {
+  transform: scale(1.1);
+}
+
+footer img:hover {
+  transform: rotate(15deg);
+  transition: transform 0.3s;
+}

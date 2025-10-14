@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+body {
+  background-color: map-get($colores, fondo);
+  font-family: $fuente;
+  @include flex(column);
+  min-height: 100vh;
+}
+
+h1 {
+  color: map-get($colores, texto);
+}
+
+p {
+  text-align: center;
+  padding: 90px;
+  color: map-get($colores, texto);
+  font-weight: bold;
+  font-size: larger;
+
+  @if (map-get($colores, fondo) == goldenrod) {
+    text-transform: uppercase;
+  }
+}

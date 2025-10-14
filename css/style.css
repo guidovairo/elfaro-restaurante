@@ -1,3 +1,8 @@
+@charset "UTF-8";
+.img-contacto, main img {
+  border-radius: 5px;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -5,94 +10,87 @@
   text-decoration: none;
 }
 
-
 body {
   background-color: goldenrod;
   font-family: Arial, sans-serif;
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
   min-height: 100vh;
 }
 
-header{
-   background-color:khaki
+h1 {
+  color: brown;
 }
 
-header nav{
+p {
+  text-align: center;
+  padding: 90px;
+  color: brown;
+  font-weight: bold;
+  font-size: larger;
+  text-transform: uppercase;
+}
+
+header {
+  background-color: khaki;
+  padding: 15px;
+}
+header nav {
   display: flex;
-  align-items: center;
+  flex-direction: row;
   justify-content: center;
-  }
-
-header img {
-  width: 80px;
- }
-
-nav ul {
+  align-items: center;
+}
+header nav ul {
   list-style: none;
   display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
   gap: 30px;
   text-align: center;
 }
-
-nav ul li a {
+header nav ul li a {
   text-decoration: none;
   color: brown;
-  font-weight:bold;
+  font-weight: bold;
+}
+header img {
+  width: 80px;
 }
 
 main {
   display: flex;
   flex-direction: row;
+  justify-content: center;
+  align-items: center;
   text-align: center;
-  align-items:center
 }
-
 main h1 {
-  color: brown;
   margin-bottom: 20px;
 }
-
-
-main img {
-  width: 300px;
-  border-radius: 5px;
-}
-
 main img {
   width: 30%;
-  border-radius: 5px;
- 
 }
 
 footer {
   display: flex;
+  flex-direction: row;
   justify-content: space-around;
+  align-items: center;
   padding: 15px;
-  background-color:khaki
-  }
-
+  background-color: khaki;
+}
 footer img {
   width: 200px;
 }
-
 footer .reseña {
   margin-left: 15px;
 }
 
-h1{
-  color: brown;
-}
-
-p{
-  text-align: center;
-  padding: 90px;
-  color:brown;
-  font-weight: bold;
-  font-size:larger;
-  }
-
-.imagen-qs{
+.imagen-qs {
   width: 400px;
   height: 400px;
 }
@@ -100,30 +98,30 @@ p{
 form {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
   width: 100%;
   max-width: 600px;
   gap: 15px;
-  align-items: center;
 }
-
-label {
+form label {
   font-weight: bold;
   margin-bottom: 5px;
 }
-
-input textarea {
+form input,
+form textarea {
   padding: 8px;
   border: 1px solid #ccc;
   border-radius: 5px;
   width: 100%;
 }
 
-#img-delivery{
+#img-delivery {
   position: absolute;
   right: -8px;
-  }
-  
-.img-contacto{
+}
+
+.img-contacto {
   display: block;
   margin-left: 0;
   margin-bottom: 10px;
@@ -131,133 +129,185 @@ input textarea {
   width: 150px;
 }
 
-.lista-contacto{
+.lista-contacto {
   margin-left: 200px;
   list-style-type: none;
   margin-top: -300px;
 }
-
-
-.lista-contacto #nrotel{
+.lista-contacto #nrotel {
   margin-top: -200px;
 }
-
-  
-.lista-contacto #nrowpp{
+.lista-contacto #nrowpp {
   margin-top: -50px;
 }
-
-.lista-contacto li{
+.lista-contacto li {
   margin-bottom: 120px;
 }
 
-
-
-
-.textexp{
+.textexp {
   width: 100%;
   height: 100%;
 }
 
+.texto-chico {
+  font-size: 14px;
+}
 
-/* media queries para index y menu-carta */
+.texto-mediano {
+  font-size: 18px;
+}
 
-/* estilos para celular */
-@media (max-width: 576px){
-   nav ul {
-    display: flex;
+.texto-grande {
+  font-size: 24px;
+}
+
+.caja-1 {
+  width: 100px;
+  height: 50px;
+}
+
+.caja-2 {
+  width: 200px;
+  height: 50px;
+}
+
+.caja-3 {
+  width: 300px;
+  height: 50px;
+}
+
+@media (max-width: 576px) {
+  nav ul {
     flex-direction: column;
-    align-items: center;
+    gap: 15px;
     padding-left: 0;
   }
-
   nav li {
-    list-style: none;
     margin: 8px 0;
   }
-
   nav a {
     font-size: 1.1rem;
-    text-decoration: none;
   }
-
   h1 {
-    text-align: center;
     font-size: 1.6rem;
     margin: 20px 0;
+    text-align: center;
   }
-
+  main {
+    flex-direction: column;
+    align-items: center;
+  }
   main img {
     width: 100%;
     height: auto;
     margin-bottom: 15px;
   }
-
-  footer {
-    text-align: center;
-    padding: 20px;
-  }
-
-  footer a {
-    display: block;
-    margin-bottom: 10px;
-    font-size: 1rem;
-  }
-
-  footer img {
-    max-width: 100%;
-    height: auto;
-  }
-}
-
-
-/* estilos para tablet */
-@media(min-width: 577px) and (max-width: 992px) {
-  nav ul {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    padding-left: 0;
-  }
-
-  nav li {
-    list-style: none;
-    margin: 10px;
-  }
-
-  nav a {
-    font-size: 1.2rem;
-    text-decoration: none;
-  }
-
-  h1 {
-    text-align: center;
-    font-size: 2rem;
-    margin: 25px 0;
-  }
-
-  main img {
-    width: 100%;
+  .imagen-qs {
+    width: 90%;
     height: auto;
     margin-bottom: 20px;
   }
-
   footer {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
     text-align: center;
+  }
+  footer img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+  }
+  .lista-contacto {
+    margin-left: 0;
+    margin-top: 0;
+  }
+  .lista-contacto li {
+    margin-bottom: 20px;
+  }
+  .img-contacto {
+    width: 100px;
+    height: 100px;
+  }
+  form {
+    width: 90%;
+  }
+}
+@media (min-width: 577px) and (max-width: 992px) {
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  nav a {
+    font-size: 1.2rem;
+  }
+  h1 {
+    font-size: 2rem;
+    margin: 25px 0;
+  }
+  main {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  main img {
+    width: 45%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+  .imagen-qs {
+    width: 70%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+  footer {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
     padding: 25px;
   }
-
-  footer a {
-    display: block;
-    margin-bottom: 15px;
-    font-size: 1.1rem;
-  }
-
   footer img {
     max-width: 80%;
     height: auto;
+    margin-bottom: 15px;
+  }
+  form {
+    max-width: 500px;
   }
 }
+body {
+  background: radial-gradient(circle, goldenrod, khaki);
+  transition: background 0.5s;
+}
 
+@keyframes mover {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+h1 {
+  animation: mover 2s infinite;
+  transform-origin: center;
+}
 
+main img {
+  transition: transform 0.3s;
+}
 
+main img:hover {
+  transform: scale(1.1);
+}
+
+footer img:hover {
+  transform: rotate(15deg);
+  transition: transform 0.3s;
+}
+
+/*# sourceMappingURL=style.css.map */
